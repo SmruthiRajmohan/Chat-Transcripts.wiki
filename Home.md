@@ -26,18 +26,20 @@ This pattern aims to convert the unstructured chat transcripts to a structured d
 * 
 
 
-Overview:
+# Overview:
 
 This code pattern uses as input Chat Transcripts between a human and a bot, and further system's queries and responses, in order to arrive at a final business recommendation. It aims to extract features from these transcripts in order to receive data suitable to use as training data for any ML model. The pattern finally outputs a Pandas dataframe, a well known dataframe used as input to various ML models.
 
 
 # Flow:
-The management of unstructured data is recognized as one of the major unsolved problems in the information technology (IT) industry, the main reason being that the tools and techniques that have proved so successful transforming structured data into business intelligence and actionable information simply don’t work when it comes to unstructured data.
+The management of unstructured data is recognized as one of the major unsolved problems in the information technology (IT) industry, the main reason being that the tools and techniques that have proved so successful transforming structured data into business intelligence and actionable information simply don’t work when it comes to unstructured data. If the unstructured data can be made useful by converting into a structured format we can reuse the data to train any sort of ML model.
 
-* The unstructured data is brought into a 3-tuple of entity-relationship-entity
-* A knowledge graph is built out of the obtained entities and relationship
-* Question is obtained and matched to entity and relationship pair
-* Answer is the result of the 3rd value in the 3-tuple obtained above
+This pattern converts the unstructured data to a csv file using the following strategy:
+
+* Extract chat transcripts and split by the number of use cases, so that each case forms one row of the dataframe along with the required recommendation
+* Each case will go through two strategies to extract the important feature-value pairs
+* The most important feature-value pairs extracted are further mapped with the other cases to obtain a uniform structure
+* Finally, a dataframe containing the value of each feature and the recommendation for each case is obtained
 
 
 # Included components:
