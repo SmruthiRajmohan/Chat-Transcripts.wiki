@@ -4,10 +4,10 @@ Welcome to the Chat-Transcripts wiki!
 Convert unstructured chat transcripts to a structured dataframe.
 
 # Short Description:
-Use Watson NLU, python NLTK and IBM Watson Studio to extract the most important feature-value pairs that affect a final business decision/ recommendation. The information obtained is converted to a structured format, such as a dataframe, it can be used as training data for improving the decision making process of any cognitive engine.
+Use Watson NLU, python NLTK and IBM Watson Studio to extract the most important feature-value pairs that affect a final business decision/ recommendation. The information obtained is converted to a structured format, such as a dataframe, it can be used as training data for improving the decision making process of any cognitive engine implementing a business process.
 
 # Introduction:
-This code pattern aims to query a knowledge base and obtain the desired answer to document-specific questions. This code pattern uses Waston Studio, Watson NLU and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
+This pattern aims to convert the unstructured chat transcripts to a structured dataframe, by extracting the most important feature-value pairs that may affect a decision making process of any business process. This code pattern uses Waston Studio and Watson NLU to provide a structured table from a set of chat conversations fed into as input for any business purpose.
 
 # Author:
 
@@ -16,7 +16,7 @@ This code pattern aims to query a knowledge base and obtain the desired answer t
 
 # Code:
 
-* https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/
+* https://github.com/IBM/extract-features-for-ml-model-from-unstructured-data
 
 
 # Demo
@@ -28,10 +28,8 @@ This code pattern aims to query a knowledge base and obtain the desired answer t
 
 Overview:
 
-This composite pattern uses a knowledge base out of domain specific documents in order to query and obtain the desired answer to document-specific questions. It uses Waston Studio, Watson NLU and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
-This composite pattern demonstrates a methodology to derive insights with IBM Cloud, Watson services, Python NLTK, Orient DB and IBM Data Science experience using the below code pattern:
+This code pattern uses as input Chat Transcripts between a human and a bot, and further system's queries and responses, in order to arrive at a final business recommendation. It aims to extract features from these transcripts in order to receive data suitable to use as training data for any ML model. The pattern finally outputs a Pandas dataframe, a well known dataframe used as input to various ML models.
 
-* [Build knowledge base with domain specific documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents)
 
 # Flow:
 The management of unstructured data is recognized as one of the major unsolved problems in the information technology (IT) industry, the main reason being that the tools and techniques that have proved so successful transforming structured data into business intelligence and actionable information simply don’t work when it comes to unstructured data.
